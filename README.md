@@ -28,6 +28,7 @@ browser, no account required to try it.
 
 - **Spotify, without the browser.** Your playlists, liked songs, albums and artists, in the app.
 - **YouTube audio, no ads.** Each track is matched to the best available recording and streamed directly.
+- **Discord status.** The playing song appears on your Discord profile as "Listening to Nox Music" with cover art, title, artists and a progress bar (off until you enable it in Settings).
 - **Synced lyrics** with romanisation for Japanese, Korean and Cyrillic, plus a tap-along synchroniser.
 - **Offline downloads** as tagged MP3s with cover art, saved under your Music folder.
 - **Long-session tools:** ten-band equaliser, crossfade, loudness levelling, AutoEq headphone correction.
@@ -39,11 +40,11 @@ The latest installer is on the [release page](https://github.com/devvv441/NoxMus
 
 | | |
 | --- | --- |
-| Version | 0.15.3 |
-| Installer | `NoxMusic-0.15.3-setup.exe` · 10,266,624 bytes |
-| Installer SHA-256 | `70bbf643793f218e9907266b7ab46623954009740ead502d8c0e3acc8e25c82f` |
-| Portable ZIP | `NoxMusic-0.15.3-win64.zip` · 8,650,552 bytes |
-| Portable SHA-256 | `6cf4b348d2a9a88fed50327ea14e6daeab7d756299905a819f49a3b1ddbb8d7a` |
+| Version | 0.16.0 |
+| Installer | `NoxMusic-0.16.0-setup.exe` · 10,259,456 bytes |
+| Installer SHA-256 | `cf1c68d37f5b8d4337489174d9e02070800ee09254072e60eb7ea9e1c290e8cc` |
+| Portable ZIP | `NoxMusic-0.16.0-win64.zip` · 8,647,063 bytes |
+| Portable SHA-256 | `f1b3b7dd0bf818ef12a02d86015013f67da2cda80d19ca0cbae89179d2279b98` |
 | Requirements | Windows 10 (1809+) or Windows 11, 64-bit |
 | Install | Per-user, no admin prompt, no reboot |
 | Data | Settings and library in `%LOCALAPPDATA%\NoxMusic` |
